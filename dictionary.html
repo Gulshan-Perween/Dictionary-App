@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dictionary App</title>
+  <link rel="stylesheet" href="dictionary.css">
+  <!-- Font Awesome CDN for Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1B2f+4/9PflnKx7G6k5k6Vd9z6lZq3r5FztlPz6J6F0kN4LZC1p2D0p4oM2G9Yl+3A=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+  <audio id="sound"></audio>
+
+  <div class="container">
+    <div class="search">
+      <input type="text" id="inp-word" placeholder="Enter a word">
+      <button id="search">Search</button>
+    </div>
+
+    <!-- Result container -->
+    <div id="result"></div>
+  </div>
+
+  <script src="dictionary.js"></script>
+</body>
+</html>

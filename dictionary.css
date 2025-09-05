@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ba4ef4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: #f8f6fa;
+}
+
+.container {
+  width: 80vmin;
+  max-width: 600px;
+  padding: 40px 30px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 20px 20px 40px rgba(93, 91, 91, 0.5);
+  text-align: left;
+  color: #2e2a30;
+}
+
+.search {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.search input {
+  border: none;
+  outline: none;
+  padding: 10px;
+  border-bottom: 3px solid #ba4ef4;
+  width: 70%;
+  font-size: 16px;
+}
+
+.search button {
+  border: none;
+  outline: none;
+  color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  width: 25%;
+  font-size: 1rem;
+  background-color: #ba4ef4;
+  cursor: pointer;
+}
+
+.result {
+  margin-top: 20px;
+}
+
+.result h3 {
+  font-size: 28px;
+  color: #2e2a30;
+  margin-bottom: 10px;
+}
+
+.result .word {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.result button {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: #ae9cff;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.result .details {
+  display: flex;
+  color: #797c9e;
+  gap: 10px;
+  margin: 5px 0 20px 0;
+  font-size: 14px;
+}
+
+
+.word-meaning {
+  color: #45475b;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.word-example {
+  color: #575a7b;
+  font-style: italic;
+  padding-left: 20px;
+  border-left: 5px solid #ae9cff;
+  font-size: 15px;
+  margin-top: 30px;
+}
